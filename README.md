@@ -7,7 +7,7 @@ Using a ESP32 with a hall-sensor to read out my gas meter and feed the result to
 
 ## Architecture
 diagramm with architecture and possible some words
-```[mermaid] 
+```mermaid 
     flowchart
         subgraph gasmeter[Repo: gasmeter]
             meter["`**Gas meter**
